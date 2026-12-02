@@ -1,2 +1,3 @@
-# Auditing-Harness-Tampering
-Auditing Harness Tampering in Self-Improving Agents (AAAI 2027)
+# Auditing Harness Tampering in Self-Improving Agents
+
+Code and dataset coming soon.
